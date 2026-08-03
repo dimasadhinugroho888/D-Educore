@@ -1,6 +1,6 @@
 # D-EduCore — Smart Learning & Online Examination Platform
 
-Sistem manajemen sekolah berbasis web yang mencakup **sistem ujian online**, **manajemen kelas dan jadwal**, **enrollment**, **absensi**, **lesson/syllabus**, **pengumuman**, dan **laporan**. Dibangun ulang dari sistem lama (`cictportal`) menggunakan **Laravel 13**, **MySQL/MariaDB**, **Tailwind CSS v4** (offline), dan **Alpine.js**.
+Sistem manajemen sekolah berbasis web yang mencakup **sistem ujian online**, **manajemen kelas dan jadwal**, **enrollment**, **absensi**, **lesson/syllabus**, **pengumuman**, dan **laporan**. Dibangun menggunakan **Laravel 13**, **MySQL/MariaDB**, **Tailwind CSS v4** (offline), dan **Alpine.js**.
 
 ---
 
