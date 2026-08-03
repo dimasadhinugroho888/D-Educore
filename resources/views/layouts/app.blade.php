@@ -24,15 +24,8 @@
              @click="sidebarOpen = false"></div>
 
         <!-- Sidebar -->
-        <aside x-show="sidebarOpen"
-               x-cloak
-               x-transition:enter="transition ease-out duration-200"
-               x-transition:enter-start="-translate-x-full"
-               x-transition:enter-end="translate-x-0"
-               x-transition:leave="transition ease-in duration-150"
-               x-transition:leave-start="translate-x-0"
-               x-transition:leave-end="-translate-x-full"
-               class="fixed inset-y-0 left-0 z-40 flex w-64 flex-col border-r border-slate-700 bg-slate-900 lg:static lg:translate-x-0 lg:transition-none"
+        <aside :class="sidebarOpen ? 'translate-x-0' : '-translate-x-full'"
+               class="fixed inset-y-0 left-0 z-40 flex w-64 -translate-x-full flex-col border-r border-slate-700 bg-slate-900 transition-transform duration-200 ease-in-out lg:translate-x-0 lg:transition-none"
                @keydown.window.escape="sidebarOpen = false">
 
             <!-- Logo -->
